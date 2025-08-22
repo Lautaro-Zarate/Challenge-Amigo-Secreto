@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --color-primary: #011627; 
+    --color-secondary: #634BDC;
+    --color-third: #1B4F3D;
+    --color-forth: #20A4F3;
+    --color-text-primary:#F6F7F8;
+}
+body{
+    font-family: "Antonio", sans-serif;
+    font-weight: 200;
+}
+.section-presentation{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(var(--color-secondary), var(--color-third));
+}
+h1{
+    font-size: 2.2rem;
+    line-height: 45px;
+    font-family: "Anton", sans-serif;
+    font-weight: 500;
+}
+.span-title{
+    color: var(--color-primary);
+    font-size: 3rem;
+}
+.section-game{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #011627;
+    height: 70vh;
+    gap: 40px;
+}
+h2{
+    font-size: 2.5rem;
+    color: var(--color-text-primary);
+    font-family: "Anton" sans-serif;
+
+}
+.container-inputs{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--color-text-primary);
+    padding: 20px;
+    border-radius: 10px;
+}
+.container-inputs label{
+    color: var(--color-primary);
+    font-size: 1.1rem;
+}
+.container-inputs input{
+    padding: 6px;
+    border-radius: 8px;
+    background-color: transparent;
+    border: 1px solid var(--color-primary);
+    outline: none;
+    color: var(--color-primary);
+}
+.container-inputs input::placeholder{
+    font-family: "Antonio", sans-serif;
+    font-size: .9rem;
+}
+.btn-add{
+    padding: 8px 16px;
+    border-radius: 8px;
+    background-color: var(--color-primary);
+    color: var(--color-text-primary);
+    border: none;
+    font-family: "Antonio", sans-serif;
+    cursor: pointer;
+}
+.btn-draw{
+    padding: 10px 30px;
+    background-color: transparent;
+    border: 1px solid var(--color-text-primary);
+    border-radius: 8px;
+    outline: none;
+    color: var(--color-text-primary);
+    font-family: "Antonio", sans-serif;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+.names-list{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 1.2rem;
+}
+.name-item{
+    background-color: var(--color-third);
+    padding: 10px 40px;
+    border-radius: 10px;
+    text-align: center;
+}
+.winner{
+    background-color: var(--color-forth);
+    color: var(--color-text-primary);
+    font-size: 2rem;
+    padding: 10px 20px;
+}
+.span-winner{
+    color: var(--color-primary);
+    font-weight: 500;
+}
+.empty-message{
+    background-color: var(--color-forth);
+    padding: 20px;
+    color: var(--color-text-primary);
+    border-radius: 10px;
+}

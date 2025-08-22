@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenge Amigo Secreto</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Antonio:wght@100..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+
+        <section class="section-presentation">
+            <h1>Challenge <br><span class="span-title"> Amigo Secreto</span></h1>
+            <img src="/assets/images/character.png" alt="">
+        </section>
+
+        <section class="section-game">
+            <h2>¡Pon el nombre de tus amigos!</h2>
+            <div class="container-inputs">
+                <label for="nameInput">Nombre del participante:</label>
+                <input type="text" id="nameInput" placeholder="Escribe un nombre...">
+                <button class="btn-add" onclick="addName()">Añadir Nombre</button>
+            </div>
+            <div>
+                <button class="btn-draw" onclick="drawName()">Sortear Amigo Secreto</button>
+            </div>
+
+            <div class="names-list" id="namesList">
+                <span class="empty-message">¡No hay ningún nombre todavía!</span>
+            </div>
+            <div class="result" id="result"></div>
+        </section>
+        
+        
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
